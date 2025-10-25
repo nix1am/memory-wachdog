@@ -1,0 +1,13 @@
+[Unit]
+Description=Memory Wachdog Service
+After=network.target
+
+[Service]
+Type=simple
+User=root
+ExecStart=/path/to/your/memory_wachdog.sh
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
